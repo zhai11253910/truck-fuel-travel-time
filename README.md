@@ -19,14 +19,14 @@ The tests cover distance and peak-speed constraints, OP and TM reconstruction, t
 | Command | Scope | Expected result |
 | --- | --- | --- |
 | python verify.py files | SHA-256 integrity | Every listed file matches |
-| python verify.py fleet | Sections 5.2 and 5.5, Tables S15, S23 and S24 | Aligned 120-s estimates and interaction tests for both maps |
-| python verify.py scores | Tables S17 and S17a | Cross-source R², score slopes and paired bootstrap intervals |
-| python verify.py fixed | Table S22 | Kinematics and map coverage of six CHTC-HT profiles |
-| python verify.py coverage | Table S18a | Screening counts, observed intensity and common-window grade comparisons |
-| python verify.py external | Tables S18, S18b and S18c | Engine signals and screened replay |
+| python verify.py fleet | Sections 5.2 and 5.5, Tables S9, S10 and S16 | Aligned 120-s estimates and interaction tests for both maps |
+| python verify.py scores | Tables S11 and S12 | Cross-source R², score slopes and paired bootstrap intervals |
+| python verify.py fixed | Section S14.2 | Kinematics and map coverage of six CHTC-HT profiles |
+| python verify.py coverage | Table S7 | Screening counts, observed intensity and common-window grade comparisons |
+| python verify.py external | Tables S5, S6 and S8 | Engine signals and screened replay |
 | python verify.py torque | Table S25 and fixed-schedule diagnostics | 1,944 paired cases and 12 CHTC-HT cases |
-| python verify.py joint | Figure 9 and Tables S27–S29 | 486 settings per cycle, 58 retained on both cycles |
-| python verify.py deadline | Section S15 and Table S30 | 580 additional fuel comparisons at the original deadlines |
+| python verify.py joint | Figure 9 and Tables S28–S30 | 486 settings per cycle, 58 retained on both cycles |
+| python verify.py deadline | Section S11 and Table S21 | 580 additional fuel comparisons at the original deadlines |
 | python verify.py sensitivity | Section S16 | Operating lines and 22-profile screens |
 
 Each command checks integrity first. To run a calculation separately, use `check_fixed_task.py`, `check_full_load.py` or `verify_screened.py`. The numerical routines are in `truckfuel/`. Paths are relative to the package. `SHA256SUMS.txt` excludes itself.
