@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this dataset and the accompanying study when using these materials."
+type: dataset
+title: "Derived data and verification code for Context-Relative Driving Style and Heavy-Truck Fuel Use under Travel-Time Constraints"
+authors:
+  - given-names: Qifang
+    family-names: Liu
+  - given-names: Yaqiang
+    family-names: Zhai
+  - given-names: Jinlong
+    family-names: Hong
+  - given-names: Yu
+    family-names: Tian
+keywords:
+  - heavy-duty trucks
+  - fuel consumption
+  - driving style
+  - travel time
+  - eco-driving
